@@ -1,11 +1,9 @@
 import { useState } from "react";
 
 function Zain() {
-   let [b, setName] = useState(10);
+   let [b, setName] = useState(0);
    
    return <div>
-
-
    <button onClick={()=>setName(b+1)}>+</button>
    <h1>{b}</h1>
    <button onClick={()=>{
